@@ -1,0 +1,13 @@
+streamlit
+youtube-transcript-api>=1.0
+langchain-core
+langchain-community
+langchain-groq
+python-dotenv
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+diffusers
+transformers
+accelerate
+torch

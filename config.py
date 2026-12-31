@@ -1,0 +1,11 @@
+LLM_MODEL = "openai/gpt-oss-20b"
+SUMMARY_BATCH_CHARS = 8000  # keeps each request under the free token limit
+SUMMARY_DIR = "summaries"
+IMAGE_MODEL = "stabilityai/sd-turbo"
+EMBEDDING_MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+CHUNK_SIZE = 1000      # characters per chunk
+CHUNK_OVERLAP = 2      # caption lines shared by neighbouring chunks
+TOP_K = 4
+HISTORY_TURNS = 4
+INDEX_DIR = "indexes_v2"
+HISTORY_DIR = "histories"
